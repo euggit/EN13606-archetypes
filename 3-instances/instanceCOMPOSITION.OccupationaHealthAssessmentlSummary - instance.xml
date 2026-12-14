@@ -2,9 +2,7 @@
 <COMPOSITION xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
              xmlns="http://EN13606-RM.xsd">
 	<name xsi:type="SIMPLE_TEXT">
-		<nullFlavor>
-			<codeValue>0001983567</codeValue>
-		</nullFlavor>
+		<originalText>0001983567</originalText>
 	</name>
 	<archetype_id>at0000</archetype_id>
 	<rc_id>
@@ -46,9 +44,8 @@
 		<!--FIRST NAME-->
 		<items xsi:type="ELEMENT">
 			<name xsi:type="SIMPLE_TEXT">
-				<nullFlavor>
-					<codeValue>Име</codeValue><!--Data value xxx!!!!-->
-				</nullFlavor>
+				<originalText>Име</originalText>
+				<!--Data value xxx!!!!-->
 			</name>
 			<archetype_id>at0003</archetype_id>
 			<rc_id>
@@ -73,9 +70,7 @@
 		<!--MIDDLE NAME-->
 		<items xsi:type="ELEMENT">
 			<name xsi:type="SIMPLE_TEXT">
-				<nullFlavor>
-					<codeValue>Презиме</codeValue>
-				</nullFlavor>
+				<originalText>Презиме</originalText>
 			</name>
 			<archetype_id>at0004</archetype_id>
 			<rc_id>
@@ -100,9 +95,8 @@
 		<!--FAMILY NAME-->
 		<items xsi:type="ELEMENT">
 			<name xsi:type="SIMPLE_TEXT">
-				<nullFlavor>
-					<codeValue>Фамилия</codeValue><!--Data value xxx!!!!-->
-				</nullFlavor>
+				<originalText>Фамилия</originalText>
+				<!--Data value xxx!!!!-->
 			</name>
 			<archetype_id>at0005</archetype_id>
 			<rc_id>
@@ -127,9 +121,8 @@
 		<!--EGN-->
 		<items xsi:type="ELEMENT">
 			<name xsi:type="SIMPLE_TEXT">
-				<nullFlavor>
-					<codeValue>ЕГН</codeValue><!--Data value xxx!!!!-->
-				</nullFlavor>
+				<originalText>ЕГН</originalText>
+				<!--Data value xxx!!!!-->
 			</name>
 			<archetype_id>at0015</archetype_id>
 			<rc_id>
@@ -154,9 +147,8 @@
 		<!--PERMANENT_ADDRESS-->
 		<items xsi:type="CLUSTER">
 			<name xsi:type="SIMPLE_TEXT">
-				<nullFlavor>
-					<codeValue>Адрес</codeValue><!--Data value xxx!!!!-->
-				</nullFlavor>
+				<originalText>Адрес</originalText>
+				<!--Data value xxx!!!!-->
 			</name>
 			<archetype_id>at0095</archetype_id>
 			<rc_id>
@@ -172,9 +164,8 @@
 			<!--DISTRICT-->
 			<parts xsi:type="ELEMENT">
 				<name xsi:type="SIMPLE_TEXT">
-					<nullFlavor>
-						<codeValue>Област</codeValue><!--Data value xxx!!!!-->
-					</nullFlavor>
+					<originalText>Област</originalText>
+					<!--Data value xxx!!!!-->
 				</name>
 				<archetype_id>at0107</archetype_id>
 				<rc_id>
@@ -203,9 +194,8 @@
 			<!--MUNICIPALITY-->
 			<parts xsi:type="ELEMENT">
 				<name xsi:type="SIMPLE_TEXT">
-					<nullFlavor>
-						<codeValue>Община</codeValue><!--Data value xxx!!!!-->
-					</nullFlavor>
+					<originalText>Община</originalText>
+					<!--Data value xxx!!!!-->
 				</name>
 				<archetype_id>at0127</archetype_id>
 				<rc_id>
@@ -216,7 +206,7 @@
 				<synthesised>true</synthesised>
 				<!--MUNICIPALITY_VALUE-->
 				<value xsi:type="SIMPLE_TEXT">
-					<originalText>>община Столична</originalText><!--Data value xxx!!!!-->
+					<originalText>община Столична</originalText><!--Data value xxx!!!!-->
 					<language>
 						<codingSchemeName>ISO_639-1</codingSchemeName>
 						<codeValue>bg</codeValue>
@@ -230,9 +220,8 @@
 			<!--CITY_TOWN-->
 			<parts xsi:type="ELEMENT">
 				<name xsi:type="SIMPLE_TEXT">
-					<nullFlavor>
-						<codeValue>Град/ село</codeValue><!--Data value xxx!!!!-->
-					</nullFlavor>
+					<originalText>Град/ село</originalText>
+					<!--Data value xxx!!!!-->
 				</name>
 				<archetype_id>at0201</archetype_id>
 				<rc_id>
@@ -257,9 +246,8 @@
 			<!--STREET_BLVD_NUM-->
 			<parts xsi:type="ELEMENT">
 				<name xsi:type="SIMPLE_TEXT">
-					<nullFlavor>
-						<codeValue>Улица, булевард</codeValue><!--Data value xxx!!!!-->
-					</nullFlavor>
+					<originalText>Улица, булевард</originalText>
+					<!--Data value xxx!!!!-->
 				</name>
 				<archetype_id>at0213</archetype_id>
 				<rc_id>
@@ -272,6 +260,19 @@
 				<value xsi:type="SIMPLE_TEXT">
 					<originalText>ул. Столична среща, 22</originalText><!--Data value xxx!!!!-->
 				</value>
+			</parts>
+			<!--COUNTRY-->
+			<parts xsi:type="ELEMENT">
+				<name xsi:type="SIMPLE_TEXT">
+					<originalText>Държава</originalText>
+				</name>
+				<archetype_id>at0063</archetype_id>
+				<rc_id>
+					<root>
+						<oid>oid_value</oid>
+					</root>
+				</rc_id>
+				<synthesised>false</synthesised>
 			</parts>
 		</items>
 		<!--GENERAL_PRACTITIONER-->
@@ -295,9 +296,8 @@
 			<!--GP_NAMES-->
 			<parts xsi:type="ELEMENT">
 				<name xsi:type="SIMPLE_TEXT">
-					<nullFlavor>
-						<codeValue>Личен лекар</codeValue><!--Data value xxx!!!!-->
-					</nullFlavor>
+					<originalText>Личен лекар</originalText>
+					<!--Data value xxx!!!!-->
 				</name>
 				<archetype_id>at0223</archetype_id>
 				<rc_id>
@@ -314,9 +314,8 @@
 			<!--GP_PRACTICE_ADDRESS-->
 			<parts xsi:type="ELEMENT">
 				<name xsi:type="SIMPLE_TEXT">
-					<nullFlavor>
-						<codeValue>Адрес на личния лекар</codeValue><!--Data value xxx!!!!-->
-					</nullFlavor>
+					<originalText>Адрес на личния лекар</originalText>
+					<!--Data value xxx!!!!-->
 				</name>
 				<archetype_id>at0225</archetype_id>
 				<rc_id>
@@ -333,9 +332,8 @@
 			<!--GP_PHONE-->
 			<parts xsi:type="ELEMENT">
 				<name xsi:type="SIMPLE_TEXT">
-					<nullFlavor>
-						<codeValue>Телефон на личния лекар</codeValue><!--Data value xxx!!!!-->
-					</nullFlavor>
+					<originalText>Телефон на личния лекар</originalText>
+					<!--Data value xxx!!!!-->
 				</name>
 				<archetype_id>at0227</archetype_id>
 				<rc_id>
@@ -353,14 +351,121 @@
 					</charset>
 				</value>
 			</parts>
+			<!--GP_PRACTICE_ID-->
+			<parts xsi:type="ELEMENT">
+				<name xsi:type="SIMPLE_TEXT">
+					<originalText>Регистрационен номер на практиката</originalText>
+				</name>
+				<archetype_id>at0259</archetype_id>
+				<rc_id>
+					<root>
+						<oid>oid_value</oid>
+					</root>
+				</rc_id>
+				<synthesised>false</synthesised>
+			</parts>
+			<!--GP_UIN-->
+			<parts xsi:type="ELEMENT">
+				<name xsi:type="SIMPLE_TEXT">
+					<originalText>УИН на личния лекар</originalText>
+				</name>
+				<archetype_id>at0261</archetype_id>
+				<rc_id>
+					<root>
+						<oid>oid_value</oid>
+					</root>
+				</rc_id>
+				<synthesised>false</synthesised>
+			</parts>
+		</items>
+		<!--OH_SERVICE-->
+		<items xsi:type="CLUSTER">
+			<name xsi:type="SIMPLE_TEXT">
+				<originalText>Служба по трудова медицина</originalText>
+			</name>
+			<archetype_id>at0136</archetype_id>
+			<rc_id>
+				<root>
+					<oid>oid_value</oid>
+				</root>
+			</rc_id>
+			<synthesised>false</synthesised>
+			<structure_type>
+				<codingSchemeName>CEN/TC251/EN13606-3:STRUCTURE_TYPE</codingSchemeName>
+				<codeValue>STRC01</codeValue>
+			</structure_type>
+			<!--OH_SERVICE_NAME-->
+			<parts xsi:type="ELEMENT">
+				<name xsi:type="SIMPLE_TEXT">
+					<originalText>Наименование на службата</originalText>
+				</name>
+				<archetype_id>at0153</archetype_id>
+				<rc_id>
+					<root>
+						<oid>oid_value</oid>
+					</root>
+				</rc_id>
+				<synthesised>false</synthesised>
+			</parts>
+			<!--OH_SERVICE_ADDR-->
+			<parts xsi:type="ELEMENT">
+				<name xsi:type="SIMPLE_TEXT">
+					<originalText>Адрес на службата</originalText>
+				</name>
+				<archetype_id>at0182</archetype_id>
+				<rc_id>
+					<root>
+						<oid>oid_value</oid>
+					</root>
+				</rc_id>
+				<synthesised>false</synthesised>
+			</parts>
+			<!--OH_PHONE-->
+			<parts xsi:type="ELEMENT">
+				<name xsi:type="SIMPLE_TEXT">
+					<originalText>Телефон на службата</originalText>
+				</name>
+				<archetype_id>at0244</archetype_id>
+				<rc_id>
+					<root>
+						<oid>oid_value</oid>
+					</root>
+				</rc_id>
+				<synthesised>false</synthesised>
+			</parts>
+			<!--OH_REGISTRY_ID-->
+			<parts xsi:type="ELEMENT">
+				<name xsi:type="SIMPLE_TEXT">
+					<originalText>Регистрационен номер на службата</originalText>
+				</name>
+				<archetype_id>at0254</archetype_id>
+				<rc_id>
+					<root>
+						<oid>oid_value</oid>
+					</root>
+				</rc_id>
+				<synthesised>false</synthesised>
+			</parts>
+			<!--OH_SERVICE_VAT-->
+			<parts xsi:type="ELEMENT">
+				<name xsi:type="SIMPLE_TEXT">
+					<originalText>ДДС номер на службата</originalText>
+				</name>
+				<archetype_id>at0256</archetype_id>
+				<rc_id>
+					<root>
+						<oid>oid_value</oid>
+					</root>
+				</rc_id>
+				<synthesised>false</synthesised>
+			</parts>
 		</items>
 	</content>
 	<!--EMPLOYMENT_HISTORY-->
 	<content xsi:type="SECTION">
 		<name xsi:type="SIMPLE_TEXT">
-			<nullFlavor>
-				<codeValue>Професионален маршрут</codeValue><!--Data value xxx!!!!-->
-			</nullFlavor>
+			<originalText>Професионален маршрут</originalText>
+			<!--Data value xxx!!!!-->
 		</name>
 		<archetype_id>at0265</archetype_id>
 		<rc_id>
@@ -372,9 +477,8 @@
 		<!--EMPLOYMENT_SECTION-->
 		<members xsi:type="SECTION">
 			<name xsi:type="SIMPLE_TEXT">
-				<nullFlavor>
-					<codeValue>Местоработата</codeValue><!--Data value xxx!!!!-->
-				</nullFlavor>
+				<originalText>Местоработата</originalText>
+				<!--Data value xxx!!!!-->
 			</name>
 			<archetype_id>at0066</archetype_id>
 			<rc_id>
@@ -401,9 +505,8 @@
 				<!--EMPLOYER-->
 				<items xsi:type="ELEMENT">
 					<name xsi:type="SIMPLE_TEXT">
-						<nullFlavor>
-							<codeValue>Работодател</codeValue><!--Data value xxx!!!!-->
-						</nullFlavor>
+						<originalText>Работодател</originalText>
+						<!--Data value xxx!!!!-->
 					</name>
 					<archetype_id>at0267</archetype_id>
 					<rc_id>
@@ -429,9 +532,8 @@
 				<!--PROFESSION-->
 				<items xsi:type="ELEMENT">
 					<name xsi:type="SIMPLE_TEXT">
-						<nullFlavor>
-							<codeValue>Професия</codeValue><!--Data value xxx!!!!-->
-						</nullFlavor>
+						<originalText>Професия</originalText>
+						<!--Data value xxx!!!!-->
 					</name>
 					<archetype_id>at0276</archetype_id>
 					<rc_id>
@@ -456,9 +558,8 @@
 				<!--EMPLOYMENT_DURATION-->
 				<items xsi:type="CLUSTER">
 					<name xsi:type="SIMPLE_TEXT">
-						<nullFlavor>
-							<codeValue>Стаж, продължителност на работа</codeValue><!--Data value xxx!!!!-->
-						</nullFlavor>
+						<originalText>Стаж, продължителност на работа</originalText>
+						<!--Data value xxx!!!!-->
 					</name>
 					<archetype_id>at0268</archetype_id>
 					<rc_id>
@@ -474,9 +575,8 @@
 					<!--START_EMPLOYMENT-->
 					<parts xsi:type="ELEMENT">
 						<name xsi:type="SIMPLE_TEXT">
-							<nullFlavor>
-								<codeValue>Дата на назначаване</codeValue><!--Data value xxx!!!!-->
-							</nullFlavor>
+							<originalText>Дата на назначаване</originalText>
+							<!--Data value xxx!!!!-->
 						</name>
 						<archetype_id>at0270</archetype_id>
 						<rc_id>
@@ -493,9 +593,8 @@
 					<!--END_EMPLOYMENT-->
 					<parts xsi:type="ELEMENT">
 						<name xsi:type="SIMPLE_TEXT">
-							<nullFlavor>
-								<codeValue>Дата на напускане</codeValue><!--Data value xxx!!!!-->
-							</nullFlavor>
+							<originalText>Дата на напускане</originalText>
+							<!--Data value xxx!!!!-->
 						</name>
 						<archetype_id>at0274</archetype_id>
 						<rc_id>
@@ -513,9 +612,8 @@
 				<!--MISSED_PERIODIC_EXAM-->
 				<items xsi:type="ELEMENT">
 					<name xsi:type="SIMPLE_TEXT">
-						<nullFlavor>
-							<codeValue>Пропуснал периодичен преглед</codeValue><!--Data value xxx!!!!-->
-						</nullFlavor>
+						<originalText>Пропуснал периодичен преглед</originalText>
+						<!--Data value xxx!!!!-->
 					</name>
 					<archetype_id>at0327</archetype_id>
 					<rc_id>
@@ -526,15 +624,14 @@
 					<synthesised>false</synthesised>
 					<!--MISSED_PERIODIC-->
 					<value xsi:type="SIMPLE_TEXT">
-						<originalText>Не</originalText><!--Data value xxx!!!!-->
+						<originalText>0</originalText><!--Data value xxx!!!!-->
 					</value>
 				</items>
 				<!--MISSED_EXAM-->
 				<items xsi:type="ELEMENT">
 					<name xsi:type="SIMPLE_TEXT">
-						<nullFlavor>
-							<codeValue>Пропуснал изследване</codeValue><!--Data value xxx!!!!-->
-						</nullFlavor>
+						<originalText>Пропуснал изследване</originalText>
+						<!--Data value xxx!!!!-->
 					</name>
 					<archetype_id>at0329</archetype_id>
 					<rc_id>
@@ -545,7 +642,7 @@
 					<synthesised>true</synthesised>
 					<!--MISSED_EXAM_VALUE-->
 					<value xsi:type="SIMPLE_TEXT">
-						<originalText>Не</originalText><!--Data value xxx!!!!-->
+						<originalText>0</originalText><!--Data value xxx!!!!-->
 					</value>
 				</items>
 			</members>
@@ -586,9 +683,8 @@
 					<!--NUMBER_OF_DOCUMENT-->
 					<parts xsi:type="ELEMENT">
 						<name xsi:type="SIMPLE_TEXT">
-							<nullFlavor>
-								<codeValue>Номер на документ за професионално заболяване</codeValue><!--Data value xxx!!!!-->
-							</nullFlavor>
+							<originalText>Номер на документ за професионално заболяване</originalText>
+							<!--Data value xxx!!!!-->
 						</name>
 						<archetype_id>at0300</archetype_id>
 						<rc_id>
@@ -599,15 +695,14 @@
 						<synthesised>true</synthesised>
 						<!--NUMBER_OF_DOCUMENT_VALUE-->
 						<value xsi:type="SIMPLE_TEXT">
-							<originalText>1122/065 от 11.02.2020</originalText><!--Data value xxx!!!!-->
+							<originalText>1122/065 от 11.02.2021</originalText><!--Data value xxx!!!!-->
 						</value>
 					</parts>
-					<!--PROFESSIONAL_ILLNESS_DIAGNOSE-->
+					<!--PROFESSIONAL_ILLNESS_DIAGNOSIS-->
 					<parts xsi:type="ELEMENT">
 						<name xsi:type="SIMPLE_TEXT">
-							<nullFlavor>
-								<codeValue>Диагноза за професионално заболяване (МКБ-10)</codeValue><!--Data value xxx!!!!-->
-							</nullFlavor>
+							<originalText>Диагноза за професионално заболяване (МКБ-10)</originalText>
+							<!--Data value xxx!!!!-->
 						</name>
 						<archetype_id>at0302</archetype_id>
 						<rc_id>
@@ -616,18 +711,12 @@
 							</root>
 						</rc_id>
 						<synthesised>true</synthesised>
-						<!--PROFESSIONAL_ILLNESS_DIAGNOSE_VALUE-->
-						<value xsi:type="CODED_TEXT">
-							<nullFlavor>
-								<codingSchemeName>ICD10_1998</codingSchemeName>
-							</nullFlavor>
-							<codedValue>
-								<nullFlavor>
-									<codeValue>G62.2</codeValue><!--Data value xxx!!!!-->
-								</nullFlavor>
-							</codedValue>
+						<!--PROFESSIONAL_ILLNESS_DIAGNOSIS_VALUE-->
+						<value xsi:type="CV">
+							<codingSchemeName>ICD10_1998</codingSchemeName>
+							<codeValue>G62.2</codeValue>
+							<displayName>Polyneuropathy due to other toxic agents</displayName>
 						</value>
-						<!-- <displayName>Professional illness diagnose</displayName> -->
 					</parts>
 				</items><!-- End data for first professional illness -->
 				<!-- Start data for second professional illness -->
@@ -651,9 +740,8 @@
 					<!--NUMBER_OF_DOCUMENT-->
 					<parts xsi:type="ELEMENT">
 						<name xsi:type="SIMPLE_TEXT">
-							<nullFlavor>
-								<codeValue>Номер на документ за професионално заболяване</codeValue><!--Data value xxx!!!!-->
-							</nullFlavor>
+							<originalText>Номер на документ за професионално заболяване</originalText>
+							<!--Data value xxx!!!!-->
 						</name>
 						<archetype_id>at0300</archetype_id>
 						<rc_id>
@@ -667,12 +755,11 @@
 							<originalText>1011/065 от 09.04.2021</originalText><!--Data value xxx!!!!-->
 						</value>
 					</parts>
-					<!--PROFESSIONAL_ILLNESS_DIAGNOSE-->
+					<!--PROFESSIONAL_ILLNESS_DIAGNOSIS-->
 					<parts xsi:type="ELEMENT">
 						<name xsi:type="SIMPLE_TEXT">
-							<nullFlavor>
-								<codeValue>Диагноза за професионално заболяване (МКБ-10)</codeValue><!--Data value xxx!!!!-->
-							</nullFlavor>
+							<originalText>Диагноза за професионално заболяване (МКБ-10)</originalText>
+							<!--Data value xxx!!!!-->
 						</name>
 						<archetype_id>at0302</archetype_id>
 						<rc_id>
@@ -681,18 +768,12 @@
 							</root>
 						</rc_id>
 						<synthesised>true</synthesised>
-						<!--PROFESSIONAL_ILLNESS_DIAGNOSE_VALUE-->
-						<value xsi:type="CODED_TEXT">
-							<nullFlavor>
-								<codingSchemeName>ICD10_1998</codingSchemeName>
-							</nullFlavor>
-							<codedValue>
-								<nullFlavor>
-									<codeValue>N14.3</codeValue><!--Data value xxx!!!!-->
-								</nullFlavor>
-							</codedValue>
+						<!--PROFESSIONAL_ILLNESS_DIAGNOSIS_VALUE-->
+						<value xsi:type="CV">
+							<codingSchemeName>ICD10_1998</codingSchemeName>
+							<codeValue>N14.3</codeValue>
+							<displayName>Nephropathy induced by heavy metals</displayName>
 						</value>
-						<!-- <displayName>Professional illness diagnose</displayName> -->
 					</parts>
 				</items><!-- End data for second professional illness -->
 				<!--LABOR_INCIDENTS-->
@@ -732,7 +813,7 @@
 							<originalText>NI</originalText>
 						</value>
 					</parts>
-					<!--LABOR_INCIDENT_DIAGNOSE-->
+					<!--LABOR_INCIDENT_DIAGNOSIS-->
 					<parts xsi:type="ELEMENT">
 						<name xsi:type="SIMPLE_TEXT">
 							<nullFlavor>
@@ -746,17 +827,11 @@
 							</root>
 						</rc_id>
 						<synthesised>false</synthesised>
-						<!--LABOR_INCIDENT_DIAGNOSE_VALUE-->
-						<value xsi:type="CODED_TEXT">
+						<!--LABOR_INCIDENT_DIAGNOSIS_VALUE-->
+						<value xsi:type="CV">
 							<nullFlavor>
-								<codingSchemeName>ICD10_1998</codingSchemeName>
+								<codeValue>NI</codeValue>
 							</nullFlavor>
-							<codedValue>
-								<nullFlavor>
-									<codeValue>NI</codeValue>
-								</nullFlavor>
-							</codedValue>
-							<!-- <displayName>Diagnose of labor incident</displayName> -->
 						</value>
 					</parts>
 					<!--DATE_OF_LABOR_INCIDENT-->
@@ -824,7 +899,7 @@
 						<codingSchemeName>CEN/TC251/EN13606-3:STRUCTURE_TYPE</codingSchemeName>
 						<codeValue>STRC01</codeValue>
 					</structure_type>
-					<!--EXEMPTION_DIAGNOSE-->
+					<!--EXEMPTION_DIAGNOSIS-->
 					<parts xsi:type="ELEMENT">
 						<name xsi:type="SIMPLE_TEXT">
 							<nullFlavor>
@@ -838,17 +913,11 @@
 							</root>
 						</rc_id>
 						<synthesised>true</synthesised>
-						<!--EXEMPTION_DIAGNOSE_VALUE-->
-						<value xsi:type="CODED_TEXT">
+						<!--EXEMPTION_DIAGNOSIS_VALUE-->
+						<value xsi:type="CV">
 							<nullFlavor>
-								<codingSchemeName>ICD10_1998</codingSchemeName>
+								<codeValue>NI</codeValue>
 							</nullFlavor>
-							<codedValue>
-								<nullFlavor>
-									<codeValue>codeValue_value</codeValue>
-								</nullFlavor>
-							</codedValue>
-							<!-- <displayName>ICD10_1998 diagnose</displayName> -->
 						</value>
 					</parts>
 					<!--WORKPLACE_RELOCATION-->
@@ -955,7 +1024,7 @@
 						</value>
 					</parts>
 				</items>
-				<!--PERMANENT_WORK_DIЯABILITY-->
+				<!--PERMANENT_WORK_DISABILITY-->
 				<items xsi:type="CLUSTER">
 					<name xsi:type="SIMPLE_TEXT">
 						<nullFlavor>
@@ -987,12 +1056,12 @@
 							</root>
 						</rc_id>
 						<synthesised>false</synthesised>
-						<!--NUMBER_DOCUMENT_DISABILITY_VALUE -->
+						<!--NUMBER_DOCUMENT_DISABILITY_VALUE-->
 						<value xsi:type="SIMPLE_TEXT">
 							<originalText>originalText_value</originalText>
 						</value>
 					</parts>
-					<!--DISABILITY_REASON_DIAGNOSE-->
+					<!--DISABILITY_REASON_DIAGNOSIS-->
 					<parts xsi:type="ELEMENT">
 						<name xsi:type="SIMPLE_TEXT">
 							<nullFlavor>
@@ -1006,17 +1075,11 @@
 							</root>
 						</rc_id>
 						<synthesised>true</synthesised>
-						<!--DISABILITY_REASON_DIAGNOSE-->
-						<value xsi:type="CODED_TEXT">
+						<!--DISABILITY_REASON_DIAGNOSIS_VALUE-->
+						<value xsi:type="CV">
 							<nullFlavor>
-								<codingSchemeName>SNOMED-CT</codingSchemeName>
+								<codeValue>NI</codeValue>
 							</nullFlavor>
-							<codedValue>
-								<nullFlavor>
-									<codeValue>codeValue_value</codeValue>
-								</nullFlavor>
-							</codedValue>
-							<!-- <displayName>Reason for disability (diagnose)</displayName> -->
 						</value>
 					</parts>
 					<!--DISABILITY_LEVEL-->
@@ -1033,7 +1096,7 @@
 							</root>
 						</rc_id>
 						<synthesised>false</synthesised>
-						<!--DISABILITY_LEVEL_LEVEL -->
+						<!--DISABILITY_LEVEL_LEVEL-->
 						<value xsi:type="SIMPLE_TEXT">
 							<originalText>Above 90%</originalText>
 							<language>
@@ -1051,9 +1114,8 @@
 			<!--WORKPLACE-->
 			<members xsi:type="ENTRY">
 				<name xsi:type="SIMPLE_TEXT">
-					<nullFlavor>
-						<codeValue>Работно място</codeValue><!--Data value xxx!!!!-->
-					</nullFlavor>
+					<originalText>Работно място</originalText>
+					<!--Data value xxx!!!!-->
 				</name>
 				<archetype_id>at0151</archetype_id>
 				<rc_id>
@@ -1066,9 +1128,8 @@
 				<!--WORKPLACE_DESCRIPTION-->
 				<items xsi:type="ELEMENT">
 					<name xsi:type="SIMPLE_TEXT">
-						<nullFlavor>
-							<codeValue>Описание на работното място</codeValue><!--Data value xxx!!!!-->
-						</nullFlavor>
+						<originalText>Описание на работното място</originalText>
+						<!--Data value xxx!!!!-->
 					</name>
 					<archetype_id>at0171</archetype_id>
 					<rc_id>
@@ -1093,9 +1154,8 @@
 				<!--WORKPLACE_ACTIVITY_DESCRIPTION-->
 				<items xsi:type="ELEMENT">
 					<name xsi:type="SIMPLE_TEXT">
-						<nullFlavor>
-							<codeValue>Дейност на работното място</codeValue><!--Data value xxx!!!!-->
-						</nullFlavor>
+						<originalText>Дейност на работното място</originalText>
+						<!--Data value xxx!!!!-->
 					</name>
 					<archetype_id>at0155</archetype_id>
 					<rc_id>
@@ -1120,9 +1180,8 @@
 				<!--WORKPLACE_FACTORS-->
 				<items xsi:type="CLUSTER">
 					<name xsi:type="SIMPLE_TEXT">
-						<nullFlavor>
-							<codeValue>Вредности на работнато място</codeValue><!--Data value xxx!!!!-->
-						</nullFlavor>
+						<originalText>Вредности на работнато място</originalText>
+						<!--Data value xxx!!!!-->
 					</name>
 					<archetype_id>at0169</archetype_id>
 					<rc_id>
@@ -1195,7 +1254,7 @@
 								<value>80.0</value>
 								<units>
 									<codingSchemeName>UCUM</codingSchemeName>
-									<codeValue>80%</codeValue>
+									<codeValue>%</codeValue>
 								</units>
 							</value>
 						</parts>
@@ -1225,9 +1284,7 @@
 						<!--ATM_PRESSURE-->
 						<parts xsi:type="ELEMENT">
 							<name xsi:type="SIMPLE_TEXT">
-								<nullFlavor>
-									<codeValue>Професионални болести, причинени от атмосферно налягане</codeValue>
-								</nullFlavor>
+								<originalText>Професионални болести, причинени от атмосферно налягане</originalText>
 							</name>
 							<archetype_id>at0113</archetype_id>
 							<rc_id>
@@ -1242,7 +1299,7 @@
 							</value>
 						</parts>
 					</parts>
-					<!--LIGHTHNING-->
+					<!--LIGHTING-->
 					<parts xsi:type="ELEMENT">
 						<name xsi:type="SIMPLE_TEXT">
 							<nullFlavor>
@@ -1256,7 +1313,7 @@
 							</root>
 						</rc_id>
 						<synthesised>true</synthesised>
-						<!--LIGHTNING_VALUE-->
+						<!--LIGHTING_VALUE-->
 						<value xsi:type="SIMPLE_TEXT">
 							<originalText>originalText_value</originalText>
 						</value>
@@ -1283,9 +1340,7 @@
 					<!--VIBRATIONS-->
 					<parts xsi:type="CLUSTER">
 						<name xsi:type="SIMPLE_TEXT">
-							<nullFlavor>
-								<codeValue>Професионални болести, причинени от локални вибрации.</codeValue>
-							</nullFlavor>
+							<originalText>Професионални болести, причинени от локални вибрации.</originalText>
 						</name>
 						<archetype_id>at0212</archetype_id>
 						<rc_id>
@@ -1301,9 +1356,7 @@
 						<!--COMMON_VIBRATIONS-->
 						<parts xsi:type="ELEMENT">
 							<name xsi:type="SIMPLE_TEXT">
-								<nullFlavor>
-									<codeValue>Професионални болести, причинени от общи вибрации.</codeValue>
-								</nullFlavor>
+								<originalText>Професионални болести, причинени от общи вибрации.</originalText>
 							</name>
 							<archetype_id>at0215</archetype_id>
 							<rc_id>
@@ -1340,9 +1393,7 @@
 					<!--IONIZING_RADIATION-->
 					<parts xsi:type="ELEMENT">
 						<name xsi:type="SIMPLE_TEXT">
-							<nullFlavor>
-								<codeValue>Професионални болести, причинени от йонизиращи лъчения</codeValue>
-							</nullFlavor>
+							<originalText>Професионални болести, причинени от йонизиращи лъчения</originalText>
 						</name>
 						<archetype_id>at0218</archetype_id>
 						<rc_id>
@@ -1359,9 +1410,7 @@
 					<!--NONIONIZING_RADIATION-->
 					<parts xsi:type="ELEMENT">
 						<name xsi:type="SIMPLE_TEXT">
-							<nullFlavor>
-								<codeValue>Професионални болести, причинени от нейонизирани лъчения</codeValue>
-							</nullFlavor>
+							<originalText>Професионални болести, причинени от нейонизирани лъчения</originalText>
 						</name>
 						<archetype_id>at0220</archetype_id>
 						<rc_id>
@@ -1415,9 +1464,8 @@
 						<!--CHEMICAL_AGENT 1-->
 						<parts xsi:type="ELEMENT">
 							<name xsi:type="SIMPLE_TEXT">
-								<nullFlavor>
-									<codeValue>Професионални болести, причинени от неорганични химични агенти</codeValue><!--Data value xxx!!!!-->
-								</nullFlavor>
+								<originalText>Професионални болести, причинени от неорганични химични агенти</originalText>
+								<!--Data value xxx!!!!-->
 							</name>
 							<archetype_id>at0233</archetype_id>
 							<rc_id>
@@ -1434,9 +1482,8 @@
 						<!--CODE-->
 						<parts xsi:type="ELEMENT">
 							<name xsi:type="SIMPLE_TEXT">
-								<nullFlavor>
-									<codeValue>Код на вредност</codeValue><!--Data value xxx!!!!-->
-								</nullFlavor>
+								<originalText>Код на вредност</originalText>
+								<!--Data value xxx!!!!-->
 							</name>
 							<archetype_id>at0080</archetype_id>
 							<rc_id>
@@ -1448,6 +1495,43 @@
 							<!--CODE_VALUE-->
 							<value xsi:type="SIMPLE_TEXT">
 								<originalText>1101</originalText><!--Data value xxx!!!!-->
+							</value>
+						</parts>
+						<!--CAS_NUMBER-->
+						<parts xsi:type="ELEMENT">
+							<name xsi:type="SIMPLE_TEXT">
+								<originalText>Код по CAS</originalText>
+							</name>
+							<archetype_id>at0608</archetype_id>
+							<rc_id>
+								<root>
+									<oid>oid_value</oid>
+								</root>
+							</rc_id>
+							<synthesised>false</synthesised>
+							<value xsi:type="CV">
+								<codingSchemeName>CAS</codingSchemeName>
+								<codeValue>7439-92-1</codeValue>
+							</value>
+						</parts>
+						<!--AIR_CONCENTRATION-->
+						<parts xsi:type="ELEMENT">
+							<name xsi:type="SIMPLE_TEXT">
+								<originalText>Концентрация във въздуха</originalText>
+							</name>
+							<archetype_id>at0610</archetype_id>
+							<rc_id>
+								<root>
+									<oid>oid_value</oid>
+								</root>
+							</rc_id>
+							<synthesised>false</synthesised>
+							<value xsi:type="PQ">
+								<value>120.0</value>
+								<units>
+									<codingSchemeName>UCUM</codingSchemeName>
+									<codeValue>ug/m3</codeValue>
+								</units>
 							</value>
 						</parts>
 					</parts>
@@ -1491,9 +1575,8 @@
 						<!--CODE-->
 						<parts xsi:type="ELEMENT">
 							<name xsi:type="SIMPLE_TEXT">
-								<nullFlavor>
-									<codeValue>Код на вредност</codeValue><!--Data value xxx!!!!-->
-								</nullFlavor>
+								<originalText>Код на вредност</originalText>
+								<!--Data value xxx!!!!-->
 							</name>
 							<archetype_id>at0080</archetype_id>
 							<rc_id>
@@ -1529,9 +1612,7 @@
 						<!--BIO_CODE-->
 						<parts xsi:type="ELEMENT">
 							<name xsi:type="SIMPLE_TEXT">
-								<nullFlavor>
-									<codeValue>Професионални болести, причинени от биологични агенти</codeValue>
-								</nullFlavor>
+								<originalText>Професионални болести, причинени от биологични агенти</originalText>
 							</name>
 							<archetype_id>at0237</archetype_id>
 							<rc_id>
@@ -1568,9 +1649,7 @@
 					<!--MANUAL_HEAVYLOAD_LIFTING-->
 					<parts xsi:type="ELEMENT">
 						<name xsi:type="SIMPLE_TEXT">
-							<nullFlavor>
-								<codeValue>Физическо натоварване (ръчна работа с тежести, двигателно-монотонна работа, работа с голяма скорост,  работна поза и др.)</codeValue>
-							</nullFlavor>
+							<originalText>Физическо натоварване (ръчна работа с тежести, двигателно-монотонна работа, работа с голяма скорост,  работна поза и др.)</originalText>
 						</name>
 						<archetype_id>at0242</archetype_id>
 						<rc_id>
@@ -1584,7 +1663,7 @@
 							<originalText>4101</originalText>
 						</value>
 					</parts>
-					<!--MONOTONIC_WORK_ACTIVITY-->
+					<!--MONOTONOUS_WORK_ACTIVITY-->
 					<parts xsi:type="ELEMENT">
 						<name xsi:type="SIMPLE_TEXT">
 							<nullFlavor>
@@ -1598,7 +1677,7 @@
 							</root>
 						</rc_id>
 						<synthesised>false</synthesised>
-						<!--MONOTONIC_WORK_VALUE-->
+						<!--MONOTONOUS_WORK_VALUE-->
 						<value xsi:type="SIMPLE_TEXT">
 							<originalText>0</originalText>
 						</value>
@@ -1606,9 +1685,7 @@
 					<!--NEURO_PSY_TENSION-->
 					<parts xsi:type="ELEMENT">
 						<name xsi:type="SIMPLE_TEXT">
-							<nullFlavor>
-								<codeValue>Професионални болести, причинени от пренапрежение.</codeValue>
-							</nullFlavor>
+							<originalText>Професионални болести, причинени от пренапрежение.</originalText>
 						</name>
 						<archetype_id>at0245</archetype_id>
 						<rc_id>
@@ -1625,9 +1702,7 @@
 					<!--WORK_ACTIVITY_ORGANIZATION-->
 					<parts xsi:type="CLUSTER">
 						<name xsi:type="SIMPLE_TEXT">
-							<nullFlavor>
-								<codeValue>Професионални болести, причинени от статично физическо усилие и динамична физическа работа.</codeValue>
-							</nullFlavor>
+							<originalText>Професионални болести, причинени от статично физическо усилие и динамична физическа работа.</originalText>
 						</name>
 						<archetype_id>at0246</archetype_id>
 						<rc_id>
@@ -1683,7 +1758,7 @@
 							<synthesised>true</synthesised>
 							<!--WORKTIME_VALUE-->
 							<value xsi:type="SIMPLE_TEXT">
-								<originalText>нормирано работно време</originalText>
+								<originalText>нормално работно време</originalText>
 								<language>
 									<codingSchemeName>ISO_639-1</codingSchemeName>
 									<codeValue>en</codeValue>
@@ -1747,9 +1822,8 @@
 			<!--PRELIMINARY_MEDICAL_EXAMS No. 1 start-->
 			<members xsi:type="ENTRY">
 				<name xsi:type="SIMPLE_TEXT">
-					<nullFlavor>
-						<codeValue>Данни за предварителен медицински преглед</codeValue><!--Data value xxx!!!!-->
-					</nullFlavor>
+					<originalText>Данни за предварителен медицински преглед</originalText>
+					<!--Data value xxx!!!!-->
 				</name>
 				<archetype_id>at0285</archetype_id>
 				<rc_id>
@@ -1762,9 +1836,8 @@
 				<!--HAS_PASSED_EXAMINATION-->
 				<items xsi:type="ELEMENT">
 					<name xsi:type="SIMPLE_TEXT">
-						<nullFlavor>
-							<codeValue>Извършено параклинично изследванe</codeValue><!--Data value xxx!!!!-->
-						</nullFlavor>
+						<originalText>Извършено параклинично изследване</originalText>
+						<!--Data value xxx!!!!-->
 					</name>
 					<archetype_id>at0286</archetype_id>
 					<rc_id>
@@ -1775,15 +1848,14 @@
 					<synthesised>false</synthesised>
 					<!--HAS_PASSED_EXAMINATION_VALUE-->
 					<value xsi:type="SIMPLE_TEXT"><!--Passed preliminary exam -->
-						<originalText>Да</originalText><!--Data value xxx!!!!-->
+						<originalText>1</originalText><!--Data value xxx!!!!-->
 					</value>
 				</items>
 				<!--CARD_PRELIMINARY_EXAM_DATA-->
 				<items xsi:type="CLUSTER">
 					<name xsi:type="SIMPLE_TEXT">
-						<nullFlavor>
-							<codeValue>Данни за изследването</codeValue><!--Data value xxx!!!!-->
-						</nullFlavor>
+						<originalText>Данни за изследването</originalText>
+						<!--Data value xxx!!!!-->
 					</name>
 					<archetype_id>at0292</archetype_id>
 					<rc_id>
@@ -1799,9 +1871,8 @@
 					<!--CARD_ISSUED_BY_DOCTOR-->
 					<parts xsi:type="ELEMENT">
 						<name xsi:type="SIMPLE_TEXT">
-							<nullFlavor>
-								<codeValue>Имена на доктор</codeValue><!--Data value xxx!!!!-->
-							</nullFlavor>
+							<originalText>Имена на доктор</originalText>
+							<!--Data value xxx!!!!-->
 						</name>
 						<archetype_id>at0294</archetype_id>
 						<rc_id>
@@ -1810,7 +1881,7 @@
 							</root>
 						</rc_id>
 						<synthesised>true</synthesised>
-						<!--CARD_ISSUED_BY__DOCTOR_VALUE -->
+						<!--CARD_ISSUED_BY_DOCTOR_VALUE-->
 						<value xsi:type="SIMPLE_TEXT">
 							<originalText>Георги Иванов</originalText><!--Data value xxx!!!!-->
 							<language>
@@ -1826,9 +1897,8 @@
 					<!--CARD_ISSUED_DATE-->
 					<parts xsi:type="ELEMENT">
 						<name xsi:type="SIMPLE_TEXT">
-							<nullFlavor>
-								<codeValue>Дата на издаване на документа</codeValue><!--Data value xxx!!!!-->
-							</nullFlavor>
+							<originalText>Дата на издаване на документа</originalText>
+							<!--Data value xxx!!!!-->
 						</name>
 						<archetype_id>at0343</archetype_id>
 						<rc_id>
@@ -1837,17 +1907,16 @@
 							</root>
 						</rc_id>
 						<synthesised>false</synthesised>
-						<!--CARD_ISSUED_DATE_VALIUE-->
+						<!--CARD_ISSUED_DATE_VALUE-->
 						<value xsi:type="DATE">
-							<date>2019-08-06</date><!--Data value xxx!!!!-->
+							<date>2017-03-22</date><!--Data value xxx!!!!-->
 						</value>
 					</parts>
 					<!--CARD_FOR_PROFESSION-->
 					<parts xsi:type="ELEMENT">
 						<name xsi:type="SIMPLE_TEXT">
-							<nullFlavor>
-								<codeValue>Изследване на упражняване на професия</codeValue><!--Data value xxx!!!!-->
-							</nullFlavor>
+							<originalText>Изследване на упражняване на професия</originalText>
+							<!--Data value xxx!!!!-->
 						</name>
 						<archetype_id>at0345</archetype_id>
 						<rc_id>
@@ -1856,7 +1925,7 @@
 							</root>
 						</rc_id>
 						<synthesised>true</synthesised>
-						<!--CARD_FOR_PROFESSION_VALUE -->
+						<!--CARD_FOR_PROFESSION_VALUE-->
 						<value xsi:type="SIMPLE_TEXT">
 							<originalText>Складов работник</originalText><!--Data value xxx!!!!-->
 							<language>
@@ -1872,9 +1941,8 @@
 					<!--EXAM_DATE-->
 					<parts xsi:type="ELEMENT">
 						<name xsi:type="SIMPLE_TEXT">
-							<nullFlavor>
-								<codeValue>Дата на изследването</codeValue><!--Data value xxx!!!!-->
-							</nullFlavor>
+							<originalText>Дата на изследването</originalText>
+							<!--Data value xxx!!!!-->
 						</name>
 						<archetype_id>at0359</archetype_id>
 						<rc_id>
@@ -1885,61 +1953,14 @@
 						<synthesised>true</synthesised>
 						<!--EXAM_DATE_VALUE-->
 						<value xsi:type="DATE">
-							<date>2019-08-01</date><!--Data value xxx!!!!-->
-						</value>
-					</parts>
-					<!--DIAGNOSE-->
-					<parts xsi:type="ELEMENT">
-						<name xsi:type="SIMPLE_TEXT">
-							<nullFlavor>
-								<codeValue>Диагноза ICD-10</codeValue><!--Data value xxx!!!!-->
-							</nullFlavor>
-						</name>
-						<archetype_id>at0361</archetype_id>
-						<rc_id>
-							<root>
-								<oid>oid_value</oid>
-							</root>
-						</rc_id>
-						<synthesised>true</synthesised>
-						<!--DIAGNOSE_VALUE-->
-						<value xsi:type="CODED_TEXT">
-							<nullFlavor>
-								<codingSchemeName>ICD10_1998</codingSchemeName>
-							</nullFlavor>
-							<codedValue>
-								<nullFlavor>
-									<codeValue>G62.2</codeValue><!--Data value xxx!!!!-->
-								</nullFlavor>
-							</codedValue>
-							<!-- <displayName>Diagnose from medical preliminary exam</displayName> -->
-						</value>
-					</parts>
-					<!--EXAMINATION-->
-					<parts xsi:type="ELEMENT">
-						<name xsi:type="SIMPLE_TEXT">
-							<nullFlavor>
-								<codeValue>Данни от изследването</codeValue><!--Data value xxx!!!!-->
-							</nullFlavor>
-						</name>
-						<archetype_id>at0040</archetype_id>
-						<rc_id>
-							<root>
-								<oid>oid_value</oid>
-							</root>
-						</rc_id>
-						<synthesised>false</synthesised>
-						<!--EXAMINATION_VALUE-->
-						<value xsi:type="SIMPLE_TEXT">
-							<originalText>повишени стойности на олово (Pb) в кръв - 55  μg/dL  (норма до 25 μg/dL)</originalText><!--Data value xxx!!!!-->
+							<date>2017-03-20</date><!--Data value xxx!!!!-->
 						</value>
 					</parts>
 					<!--DOCTOR_CONCLUSION-->
 					<parts xsi:type="ELEMENT">
 						<name xsi:type="SIMPLE_TEXT">
-							<nullFlavor>
-								<codeValue>Заключение за годност да упражнява професията</codeValue><!--Data value xxx!!!!-->
-							</nullFlavor>
+							<originalText>Заключение за годност да упражнява професията</originalText>
+							<!--Data value xxx!!!!-->
 						</name>
 						<archetype_id>at0381</archetype_id>
 						<rc_id>
@@ -1964,225 +1985,6 @@
 				</items>
 			</members>
 			<!--PRELIMINARY_MEDICAL_EXAMS No. 1 end-->
-			<!--PRELIMINARY_MEDICAL_EXAMS No. 2 start-->
-			<members xsi:type="ENTRY">
-				<name xsi:type="SIMPLE_TEXT">
-					<nullFlavor>
-						<codeValue>Данни за предварителен медицински преглед</codeValue><!--Data value xxx!!!!-->
-					</nullFlavor>
-				</name>
-				<archetype_id>at0285</archetype_id>
-				<rc_id>
-					<root>
-						<oid>oid_value</oid>
-					</root>
-				</rc_id>
-				<synthesised>false</synthesised>
-				<uncertainty_expressed>true</uncertainty_expressed>
-				<!--HAS_PASSED_EXAMINATION-->
-				<items xsi:type="ELEMENT">
-					<name xsi:type="SIMPLE_TEXT">
-						<nullFlavor>
-							<codeValue>Извършено параклинични изследванe</codeValue><!--Data value xxx!!!!-->
-						</nullFlavor>
-					</name>
-					<archetype_id>at0286</archetype_id>
-					<rc_id>
-						<root>
-							<oid>oid_value</oid>
-						</root>
-					</rc_id>
-					<synthesised>false</synthesised>
-					<!--HAS_PASSED_EXAMINATION_VALUE-->
-					<value xsi:type="SIMPLE_TEXT"><!--Passed preliminary exam -->
-						<originalText>Да</originalText><!--Data value xxx!!!!-->
-					</value>
-				</items>
-				<items xsi:type="CLUSTER">
-					<name xsi:type="SIMPLE_TEXT">
-						<nullFlavor>
-							<codeValue>Данни за изследването</codeValue><!--Data value xxx!!!!-->
-						</nullFlavor>
-					</name>
-					<archetype_id>at0292</archetype_id>
-					<rc_id>
-						<root>
-							<oid>oid_value</oid>
-						</root>
-					</rc_id>
-					<synthesised>false</synthesised>
-					<structure_type>
-						<codingSchemeName>CEN/TC251/EN13606-3:STRUCTURE_TYPE</codingSchemeName>
-						<codeValue>STRC01</codeValue>
-					</structure_type>
-					<!--CARD_ISSUED_BY_DOCTOR-->
-					<parts xsi:type="ELEMENT">
-						<name xsi:type="SIMPLE_TEXT">
-							<nullFlavor>
-								<codeValue>Имена на доктор</codeValue><!--Data value xxx!!!!-->
-							</nullFlavor>
-						</name>
-						<archetype_id>at0294</archetype_id>
-						<rc_id>
-							<root>
-								<oid>oid_value</oid>
-							</root>
-						</rc_id>
-						<synthesised>true</synthesised>
-						<!--CARD_ISSUED_BY__DOCTOR_VALUE -->
-						<value xsi:type="SIMPLE_TEXT">
-							<originalText>Иван Георгиев</originalText><!--Data value xxx!!!!-->
-							<language>
-								<codingSchemeName>ISO_639-1</codingSchemeName>
-								<codeValue>en</codeValue>
-							</language>
-							<charset>
-								<codingSchemeName>IANA::CHARACTER_SET</codingSchemeName>
-								<codeValue>UTF-16</codeValue>
-							</charset>
-						</value>
-					</parts>
-					<!--CARD_ISSUED_DATE-->
-					<parts xsi:type="ELEMENT">
-						<name xsi:type="SIMPLE_TEXT">
-							<nullFlavor>
-								<codeValue>Дата на издаване на документа</codeValue><!--Data value xxx!!!!-->
-							</nullFlavor>
-						</name>
-						<archetype_id>at0343</archetype_id>
-						<rc_id>
-							<root>
-								<oid>oid_value</oid>
-							</root>
-						</rc_id>
-						<synthesised>false</synthesised>
-						<!--CARD_ISSUED_DATE_VALIUE-->
-						<value xsi:type="DATE">
-							<date>2020-07-05</date><!--Data value xxx!!!!-->
-						</value>
-					</parts>
-					<!--CARD_FOR_PROFESSION-->
-					<parts xsi:type="ELEMENT">
-						<name xsi:type="SIMPLE_TEXT">
-							<nullFlavor>
-								<codeValue>Изследване на упражняване на професия</codeValue><!--Data value xxx!!!!-->
-							</nullFlavor>
-						</name>
-						<archetype_id>at0345</archetype_id>
-						<rc_id>
-							<root>
-								<oid>oid_value</oid>
-							</root>
-						</rc_id>
-						<synthesised>true</synthesised>
-						<!--CARD_FOR_PROFESSION_VALUE -->
-						<value xsi:type="SIMPLE_TEXT">
-							<originalText>Складов работник</originalText><!--Data value xxx!!!!-->
-							<language>
-								<codingSchemeName>ISO_639-1</codingSchemeName>
-								<codeValue>bg</codeValue>
-							</language>
-							<charset>
-								<codingSchemeName>IANA::CHARACTER_SET</codingSchemeName>
-								<codeValue>UTF-16</codeValue>
-							</charset>
-						</value>
-					</parts>
-					<!--EXAM_DATE-->
-					<parts xsi:type="ELEMENT">
-						<name xsi:type="SIMPLE_TEXT">
-							<nullFlavor>
-								<codeValue>Дата на изследването</codeValue><!--Data value xxx!!!!-->
-							</nullFlavor>
-						</name>
-						<archetype_id>at0359</archetype_id>
-						<rc_id>
-							<root>
-								<oid>oid_value</oid>
-							</root>
-						</rc_id>
-						<synthesised>true</synthesised>
-						<!--EXAM_DATE_VALUE-->
-						<value xsi:type="DATE">
-							<date>2020-07-03</date><!--Data value xxx!!!!-->
-						</value>
-					</parts>
-					<!--DIAGNOSE-->
-					<parts xsi:type="ELEMENT">
-						<name xsi:type="SIMPLE_TEXT">
-							<nullFlavor>
-								<codeValue>Диагноза ICD-10</codeValue><!--Data value xxx!!!!-->
-							</nullFlavor>
-						</name>
-						<archetype_id>at0361</archetype_id>
-						<rc_id>
-							<root>
-								<oid>oid_value</oid>
-							</root>
-						</rc_id>
-						<synthesised>true</synthesised>
-						<!--DIAGNOSE_VALUE-->
-						<value xsi:type="CODED_TEXT">
-							<nullFlavor>
-								<codingSchemeName>ICD10_1998</codingSchemeName>
-							</nullFlavor>
-							<codedValue>
-								<nullFlavor>
-									<codeValue>G62.2</codeValue><!--Data value xxx!!!!-->
-								</nullFlavor>
-							</codedValue>
-							<!-- <displayName>Diagnose from medical preliminary exam</displayName> -->
-						</value>
-					</parts>
-					<!--EXAMINATION-->
-					<parts xsi:type="ELEMENT">
-						<name xsi:type="SIMPLE_TEXT">
-							<nullFlavor>
-								<codeValue>Данни от изследването</codeValue><!--Data value xxx!!!!-->
-							</nullFlavor>
-						</name>
-						<archetype_id>at0040</archetype_id>
-						<rc_id>
-							<root>
-								<oid>oid_value</oid>
-							</root>
-						</rc_id>
-						<synthesised>false</synthesised>
-						<!--EXAMINATION_VALUE-->
-						<value xsi:type="SIMPLE_TEXT">
-							<originalText>повишени стойности на олово (Pb) в кръв - 0.25  μmol/L  (норма до 0.10  μmol/L),повишени стойности на олово (Pb) в урина - 0.55  µmol/l</originalText><!--Data value xxx!!!!-->
-						</value>
-					</parts>
-					<!--DOCTOR_CONCLUSION-->
-					<parts xsi:type="ELEMENT">
-						<name xsi:type="SIMPLE_TEXT">
-							<nullFlavor>
-								<codeValue>Заключение за годност да упражнява професията</codeValue><!--Data value xxx!!!!-->
-							</nullFlavor>
-						</name>
-						<archetype_id>at0381</archetype_id>
-						<rc_id>
-							<root>
-								<oid>oid_value</oid>
-							</root>
-						</rc_id>
-						<synthesised>true</synthesised>
-						<!--DOCTOR_CONCLUSION_VALUE-->
-						<value xsi:type="SIMPLE_TEXT">
-							<originalText>Може да упражнява професията Складов работник до 3 год след назначението</originalText><!--Data value xxx!!!!-->
-							<language>
-								<codingSchemeName>ISO_639-1</codingSchemeName>
-								<codeValue>bg</codeValue>
-							</language>
-							<charset>
-								<codingSchemeName>IANA::CHARACTER_SET</codingSchemeName>
-								<codeValue>UTF-16</codeValue>
-							</charset>
-						</value>
-					</parts>
-				</items>
-			</members>
-			<!-- Preliminary exam 2 end -->
 			<!--PRELIMINARY_OBLIGATORY_EXAM-->
 			<members xsi:type="ENTRY">
 				<name xsi:type="SIMPLE_TEXT">
@@ -2284,12 +2086,12 @@
 							</root>
 						</rc_id>
 						<synthesised>true</synthesised>
-						<!--DATE_VALUE -->
+						<!--DATE_VALUE-->
 						<value xsi:type="DATE">
 							<date>2082-05-04</date>
 						</value>
 					</parts>
-					<!--CONCLUSION__CONCLUSION-->
+					<!--CONCLUSION_CONCLUSION-->
 					<parts xsi:type="CLUSTER">
 						<name xsi:type="SIMPLE_TEXT">
 							<nullFlavor>
@@ -2348,7 +2150,7 @@
 								</root>
 							</rc_id>
 							<synthesised>true</synthesised>
-							<!--WORKPLACE_OK_VALUE -->
+							<!--WORKPLACE_OK_VALUE-->
 							<value xsi:type="SIMPLE_TEXT">
 								<originalText>originalText_value</originalText>
 								<language>
@@ -2393,7 +2195,7 @@
 									</root>
 								</rc_id>
 								<synthesised>false</synthesised>
-								<!--CONDITION_VALUE -->
+								<!--CONDITION_VALUE-->
 								<value xsi:type="SIMPLE_TEXT">
 									<originalText>originalText_value</originalText>
 									<language>
@@ -2439,7 +2241,7 @@
 									</root>
 								</rc_id>
 								<synthesised>true</synthesised>
-								<!--PROFESSION_VALUE -->
+								<!--PROFESSION_VALUE-->
 								<value xsi:type="SIMPLE_TEXT">
 									<originalText>originalText_value</originalText>
 									<language>
@@ -2466,7 +2268,7 @@
 									</root>
 								</rc_id>
 								<synthesised>true</synthesised>
-								<!--INDUSTRY_VALUE -->
+								<!--INDUSTRY_VALUE-->
 								<value xsi:type="SIMPLE_TEXT">
 									<originalText>originalText_value</originalText>
 									<language>
@@ -2483,12 +2285,10 @@
 					</parts>
 				</items>
 			</members>
-			<!--PERIODIC_MEDICAL_EXAMS-->
+			<!--PERIODIC_MEDICAL_EXAMS No. 1-->
 			<members xsi:type="ENTRY">
 				<name xsi:type="SIMPLE_TEXT">
-					<nullFlavor>
-						<codeValue>NI</codeValue>
-					</nullFlavor>
+					<originalText>Данни за периодичен медицински преглед</originalText>
 				</name>
 				<archetype_id>at0512</archetype_id>
 				<rc_id>
@@ -2501,9 +2301,7 @@
 				<!--EXAM_WORKPLACE-->
 				<items xsi:type="ELEMENT">
 					<name xsi:type="SIMPLE_TEXT">
-						<nullFlavor>
-							<codeValue>NI</codeValue>
-						</nullFlavor>
+						<originalText>Работно място</originalText>
 					</name>
 					<archetype_id>at0513</archetype_id>
 					<rc_id>
@@ -2514,15 +2312,13 @@
 					<synthesised>true</synthesised>
 					<!--EXAM_WORKPLACE_VALUE-->
 					<value xsi:type="SIMPLE_TEXT">
-						<originalText>originalText_value</originalText>
+						<originalText>Склад за акумулатори</originalText>
 					</value>
 				</items>
 				<!--EXAM_FOR_PROFESSION-->
 				<items xsi:type="ELEMENT">
 					<name xsi:type="SIMPLE_TEXT">
-						<nullFlavor>
-							<codeValue>NI</codeValue>
-						</nullFlavor>
+						<originalText>Длъжност/професия</originalText>
 					</name>
 					<archetype_id>at0526</archetype_id>
 					<rc_id>
@@ -2531,12 +2327,12 @@
 						</root>
 					</rc_id>
 					<synthesised>false</synthesised>
-					<!--EXAM_FOR_PROFESSION_VALUE -->
+					<!--EXAM_FOR_PROFESSION_VALUE-->
 					<value xsi:type="SIMPLE_TEXT">
-						<originalText>originalText_value</originalText>
+						<originalText>Складов работник</originalText>
 						<language>
 							<codingSchemeName>ISO_639-1</codingSchemeName>
-							<codeValue>en</codeValue>
+							<codeValue>bg</codeValue>
 						</language>
 						<charset>
 							<codingSchemeName>IANA::CHARACTER_SET</codingSchemeName>
@@ -2547,9 +2343,7 @@
 				<!--EXAM_DATE-->
 				<items xsi:type="ELEMENT">
 					<name xsi:type="SIMPLE_TEXT">
-						<nullFlavor>
-							<codeValue>NI</codeValue>
-						</nullFlavor>
+						<originalText>Дата на прегледа</originalText>
 					</name>
 					<archetype_id>at0552</archetype_id>
 					<rc_id>
@@ -2558,17 +2352,15 @@
 						</root>
 					</rc_id>
 					<synthesised>true</synthesised>
-					<!--EXAM_DATE_VALUE -->
+					<!--EXAM_DATE_VALUE-->
 					<value xsi:type="DATE">
-						<date>1931-11-04</date>
+						<date>2020-07-21</date>
 					</value>
 				</items>
 				<!--EXAM_AUTHORITY-->
 				<items xsi:type="ELEMENT">
 					<name xsi:type="SIMPLE_TEXT">
-						<nullFlavor>
-							<codeValue>NI</codeValue>
-						</nullFlavor>
+						<originalText>Медицинско заведение, извършило прегледа</originalText>
 					</name>
 					<archetype_id>at0560</archetype_id>
 					<rc_id>
@@ -2577,17 +2369,11 @@
 						</root>
 					</rc_id>
 					<synthesised>true</synthesised>
-					<!--EXAM_AUTHORITY_VALUE  -->
-					<value xsi:type="SIMPLE_TEXT">
-						<originalText>originalText_value</originalText>
-					</value>
 				</items>
 				<!--DOCTOR_SPECIALTY-->
 				<items xsi:type="ELEMENT">
 					<name xsi:type="SIMPLE_TEXT">
-						<nullFlavor>
-							<codeValue>NI</codeValue>
-						</nullFlavor>
+						<originalText>Вид на медицинските специалисти</originalText>
 					</name>
 					<archetype_id>at0562</archetype_id>
 					<rc_id>
@@ -2598,7 +2384,7 @@
 					<synthesised>true</synthesised>
 					<!--DOCTOR_SPECIALTY_VALUE-->
 					<value xsi:type="SIMPLE_TEXT">
-						<originalText>originalText_value</originalText>
+						<originalText>лекар по трудова медицина</originalText>
 						<language>
 							<codingSchemeName>ISO_639-1</codingSchemeName>
 							<codeValue>bg</codeValue>
@@ -2612,9 +2398,7 @@
 				<!--EXAM_DESCRIPTION-->
 				<items xsi:type="ELEMENT">
 					<name xsi:type="SIMPLE_TEXT">
-						<nullFlavor>
-							<codeValue>NI</codeValue>
-						</nullFlavor>
+						<originalText>Вид на извършените функционални и лабораторни изследвания</originalText>
 					</name>
 					<archetype_id>at0576</archetype_id>
 					<rc_id>
@@ -2625,7 +2409,7 @@
 					<synthesised>true</synthesised>
 					<!--EXAM_DESCRIPTION_VALUE-->
 					<value xsi:type="SIMPLE_TEXT">
-						<originalText>originalText_value</originalText>
+						<originalText>Изследване на олово в кръвта</originalText>
 						<language>
 							<codingSchemeName>ISO_639-1</codingSchemeName>
 							<codeValue>bg</codeValue>
@@ -2636,12 +2420,103 @@
 						</charset>
 					</value>
 				</items>
+				<!--BIOLOGICAL_MONITORING-->
+				<items xsi:type="CLUSTER">
+					<name xsi:type="SIMPLE_TEXT">
+						<originalText>Биологичен мониторинг</originalText>
+					</name>
+					<archetype_id>at0613</archetype_id>
+					<rc_id>
+						<root>
+							<oid>oid_value</oid>
+						</root>
+					</rc_id>
+					<synthesised>false</synthesised>
+					<structure_type>
+						<codingSchemeName>CEN/TC251/EN13606-3:STRUCTURE_TYPE</codingSchemeName>
+						<codeValue>STRC01</codeValue>
+					</structure_type>
+					<!--AGENT-->
+					<parts xsi:type="ELEMENT">
+						<name xsi:type="SIMPLE_TEXT">
+							<originalText>Агент</originalText>
+						</name>
+						<archetype_id>at0614</archetype_id>
+						<rc_id>
+							<root>
+								<oid>oid_value</oid>
+							</root>
+						</rc_id>
+						<synthesised>false</synthesised>
+						<value xsi:type="CV">
+							<codingSchemeName>CAS</codingSchemeName>
+							<codeValue>7439-92-1</codeValue>
+						</value>
+					</parts>
+					<!--SPECIMEN-->
+					<parts xsi:type="ELEMENT">
+						<name xsi:type="SIMPLE_TEXT">
+							<originalText>Биологична проба</originalText>
+						</name>
+						<archetype_id>at0616</archetype_id>
+						<rc_id>
+							<root>
+								<oid>oid_value</oid>
+							</root>
+						</rc_id>
+						<synthesised>false</synthesised>
+						<value xsi:type="SIMPLE_TEXT">
+							<originalText>кръв</originalText>
+						</value>
+					</parts>
+					<!--RESULT-->
+					<parts xsi:type="ELEMENT">
+						<name xsi:type="SIMPLE_TEXT">
+							<originalText>Резултат</originalText>
+						</name>
+						<archetype_id>at0618</archetype_id>
+						<rc_id>
+							<root>
+								<oid>oid_value</oid>
+							</root>
+						</rc_id>
+						<synthesised>false</synthesised>
+						<value xsi:type="PQ">
+							<value>55.0</value>
+							<units>
+								<codingSchemeName>UCUM</codingSchemeName>
+								<codeValue>ug/dL</codeValue>
+							</units>
+						</value>
+					</parts>
+					<!--REFERENCE_RANGE-->
+					<parts xsi:type="ELEMENT">
+						<name xsi:type="SIMPLE_TEXT">
+							<originalText>Референтна граница</originalText>
+						</name>
+						<archetype_id>at0621</archetype_id>
+						<rc_id>
+							<root>
+								<oid>oid_value</oid>
+							</root>
+						</rc_id>
+						<synthesised>false</synthesised>
+						<value xsi:type="IVLPQ">
+							<high>
+								<value>25.0</value>
+								<units>
+									<codingSchemeName>UCUM</codingSchemeName>
+									<codeValue>ug/dL</codeValue>
+								</units>
+							</high>
+							<highClosed>true</highClosed>
+						</value>
+					</parts>
+				</items>
 				<!--CONCLUSION-->
 				<items xsi:type="CLUSTER">
 					<name xsi:type="SIMPLE_TEXT">
-						<nullFlavor>
-							<codeValue>NI</codeValue>
-						</nullFlavor>
+						<originalText>Заключение на лекаря</originalText>
 					</name>
 					<archetype_id>at0584</archetype_id>
 					<rc_id>
@@ -2654,12 +2529,10 @@
 						<codingSchemeName>CEN/TC251/EN13606-3:STRUCTURE_TYPE</codingSchemeName>
 						<codeValue>STRC01</codeValue>
 					</structure_type>
-					<!--CLINICALY_FIT-->
+					<!--CLINICALLY_FIT-->
 					<parts xsi:type="ELEMENT">
 						<name xsi:type="SIMPLE_TEXT">
-							<nullFlavor>
-								<codeValue>NI</codeValue>
-							</nullFlavor>
+							<originalText>Клинично здрав</originalText>
 						</name>
 						<archetype_id>at0586</archetype_id>
 						<rc_id>
@@ -2668,17 +2541,329 @@
 							</root>
 						</rc_id>
 						<synthesised>false</synthesised>
-						<!--CLINICALY_FIT_VALUE-->
+						<!--CLINICALLY_FIT_VALUE-->
 						<value xsi:type="SIMPLE_TEXT">
 							<originalText>1</originalText>
+						</value>
+					</parts>
+					<!--DISPENSARIZATION_YESNO-->
+					<parts xsi:type="ELEMENT">
+						<name xsi:type="SIMPLE_TEXT">
+							<originalText>Подлежи на диспансеризация</originalText>
+						</name>
+						<archetype_id>at0593</archetype_id>
+						<rc_id>
+							<root>
+								<oid>oid_value</oid>
+							</root>
+						</rc_id>
+						<synthesised>false</synthesised>
+						<!--DISPENSARIZATION_YESNO_VALUE-->
+						<value xsi:type="SIMPLE_TEXT">
+							<originalText>0</originalText>
+						</value>
+					</parts>
+					<!--HOSPITALIZATION_YESNO-->
+					<parts xsi:type="ELEMENT">
+						<name xsi:type="SIMPLE_TEXT">
+							<originalText>Подлежи на хоспитализация</originalText>
+						</name>
+						<archetype_id>at0595</archetype_id>
+						<rc_id>
+							<root>
+								<oid>oid_value</oid>
+							</root>
+						</rc_id>
+						<synthesised>true</synthesised>
+						<!--HOSPITALIZATION_YESNO_VALUE-->
+						<value xsi:type="SIMPLE_TEXT">
+							<originalText>0</originalText>
+						</value>
+					</parts>
+					<!--NEEDS_EMPLOYMENT-->
+					<parts xsi:type="ELEMENT">
+						<name xsi:type="SIMPLE_TEXT">
+							<originalText>Нуждае се от трудоустрояване</originalText>
+						</name>
+						<archetype_id>at0597</archetype_id>
+						<rc_id>
+							<root>
+								<oid>oid_value</oid>
+							</root>
+						</rc_id>
+						<synthesised>true</synthesised>
+						<!--NEEDS_EMPLOYMENT_VALUE-->
+						<value xsi:type="SIMPLE_TEXT">
+							<originalText>0</originalText>
+						</value>
+					</parts>
+				</items>
+			</members>
+			<!--PERIODIC_MEDICAL_EXAMS No. 2-->
+			<members xsi:type="ENTRY">
+				<name xsi:type="SIMPLE_TEXT">
+					<originalText>Данни за периодичен медицински преглед</originalText>
+				</name>
+				<archetype_id>at0512</archetype_id>
+				<rc_id>
+					<root>
+						<oid>oid_value</oid>
+					</root>
+				</rc_id>
+				<synthesised>false</synthesised>
+				<uncertainty_expressed>true</uncertainty_expressed>
+				<!--EXAM_WORKPLACE-->
+				<items xsi:type="ELEMENT">
+					<name xsi:type="SIMPLE_TEXT">
+						<originalText>Работно място</originalText>
+					</name>
+					<archetype_id>at0513</archetype_id>
+					<rc_id>
+						<root>
+							<oid>oid_value</oid>
+						</root>
+					</rc_id>
+					<synthesised>true</synthesised>
+					<!--EXAM_WORKPLACE_VALUE-->
+					<value xsi:type="SIMPLE_TEXT">
+						<originalText>Склад за акумулатори</originalText>
+					</value>
+				</items>
+				<!--EXAM_FOR_PROFESSION-->
+				<items xsi:type="ELEMENT">
+					<name xsi:type="SIMPLE_TEXT">
+						<originalText>Длъжност/професия</originalText>
+					</name>
+					<archetype_id>at0526</archetype_id>
+					<rc_id>
+						<root>
+							<oid>oid_value</oid>
+						</root>
+					</rc_id>
+					<synthesised>false</synthesised>
+					<!--EXAM_FOR_PROFESSION_VALUE-->
+					<value xsi:type="SIMPLE_TEXT">
+						<originalText>Складов работник</originalText>
+						<language>
+							<codingSchemeName>ISO_639-1</codingSchemeName>
+							<codeValue>bg</codeValue>
+						</language>
+						<charset>
+							<codingSchemeName>IANA::CHARACTER_SET</codingSchemeName>
+							<codeValue>UTF-16</codeValue>
+						</charset>
+					</value>
+				</items>
+				<!--EXAM_DATE-->
+				<items xsi:type="ELEMENT">
+					<name xsi:type="SIMPLE_TEXT">
+						<originalText>Дата на прегледа</originalText>
+					</name>
+					<archetype_id>at0552</archetype_id>
+					<rc_id>
+						<root>
+							<oid>oid_value</oid>
+						</root>
+					</rc_id>
+					<synthesised>true</synthesised>
+					<!--EXAM_DATE_VALUE-->
+					<value xsi:type="DATE">
+						<date>2020-10-21</date>
+					</value>
+				</items>
+				<!--EXAM_AUTHORITY-->
+				<items xsi:type="ELEMENT">
+					<name xsi:type="SIMPLE_TEXT">
+						<originalText>Медицинско заведение, извършило прегледа</originalText>
+					</name>
+					<archetype_id>at0560</archetype_id>
+					<rc_id>
+						<root>
+							<oid>oid_value</oid>
+						</root>
+					</rc_id>
+					<synthesised>true</synthesised>
+				</items>
+				<!--DOCTOR_SPECIALTY-->
+				<items xsi:type="ELEMENT">
+					<name xsi:type="SIMPLE_TEXT">
+						<originalText>Вид на медицинските специалисти</originalText>
+					</name>
+					<archetype_id>at0562</archetype_id>
+					<rc_id>
+						<root>
+							<oid>oid_value</oid>
+						</root>
+					</rc_id>
+					<synthesised>true</synthesised>
+					<!--DOCTOR_SPECIALTY_VALUE-->
+					<value xsi:type="SIMPLE_TEXT">
+						<originalText>лекар по трудова медицина</originalText>
+						<language>
+							<codingSchemeName>ISO_639-1</codingSchemeName>
+							<codeValue>bg</codeValue>
+						</language>
+						<charset>
+							<codingSchemeName>IANA::CHARACTER_SET</codingSchemeName>
+							<codeValue>UTF-16</codeValue>
+						</charset>
+					</value>
+				</items>
+				<!--EXAM_DESCRIPTION-->
+				<items xsi:type="ELEMENT">
+					<name xsi:type="SIMPLE_TEXT">
+						<originalText>Вид на извършените функционални и лабораторни изследвания</originalText>
+					</name>
+					<archetype_id>at0576</archetype_id>
+					<rc_id>
+						<root>
+							<oid>oid_value</oid>
+						</root>
+					</rc_id>
+					<synthesised>true</synthesised>
+					<!--EXAM_DESCRIPTION_VALUE-->
+					<value xsi:type="SIMPLE_TEXT">
+						<originalText>Изследване на олово в урината</originalText>
+						<language>
+							<codingSchemeName>ISO_639-1</codingSchemeName>
+							<codeValue>bg</codeValue>
+						</language>
+						<charset>
+							<codingSchemeName>IANA::CHARACTER_SET</codingSchemeName>
+							<codeValue>UTF-16</codeValue>
+						</charset>
+					</value>
+				</items>
+				<!--BIOLOGICAL_MONITORING-->
+				<items xsi:type="CLUSTER">
+					<name xsi:type="SIMPLE_TEXT">
+						<originalText>Биологичен мониторинг</originalText>
+					</name>
+					<archetype_id>at0613</archetype_id>
+					<rc_id>
+						<root>
+							<oid>oid_value</oid>
+						</root>
+					</rc_id>
+					<synthesised>false</synthesised>
+					<structure_type>
+						<codingSchemeName>CEN/TC251/EN13606-3:STRUCTURE_TYPE</codingSchemeName>
+						<codeValue>STRC01</codeValue>
+					</structure_type>
+					<!--AGENT-->
+					<parts xsi:type="ELEMENT">
+						<name xsi:type="SIMPLE_TEXT">
+							<originalText>Агент</originalText>
+						</name>
+						<archetype_id>at0614</archetype_id>
+						<rc_id>
+							<root>
+								<oid>oid_value</oid>
+							</root>
+						</rc_id>
+						<synthesised>false</synthesised>
+						<value xsi:type="CV">
+							<codingSchemeName>CAS</codingSchemeName>
+							<codeValue>7439-92-1</codeValue>
+						</value>
+					</parts>
+					<!--SPECIMEN-->
+					<parts xsi:type="ELEMENT">
+						<name xsi:type="SIMPLE_TEXT">
+							<originalText>Биологична проба</originalText>
+						</name>
+						<archetype_id>at0616</archetype_id>
+						<rc_id>
+							<root>
+								<oid>oid_value</oid>
+							</root>
+						</rc_id>
+						<synthesised>false</synthesised>
+						<value xsi:type="SIMPLE_TEXT">
+							<originalText>урина</originalText>
+						</value>
+					</parts>
+					<!--RESULT-->
+					<parts xsi:type="ELEMENT">
+						<name xsi:type="SIMPLE_TEXT">
+							<originalText>Резултат</originalText>
+						</name>
+						<archetype_id>at0618</archetype_id>
+						<rc_id>
+							<root>
+								<oid>oid_value</oid>
+							</root>
+						</rc_id>
+						<synthesised>false</synthesised>
+						<value xsi:type="PQ">
+							<value>0.25</value>
+							<units>
+								<codingSchemeName>UCUM</codingSchemeName>
+								<codeValue>umol/L</codeValue>
+							</units>
+						</value>
+					</parts>
+					<!--REFERENCE_RANGE-->
+					<parts xsi:type="ELEMENT">
+						<name xsi:type="SIMPLE_TEXT">
+							<originalText>Референтна граница</originalText>
+						</name>
+						<archetype_id>at0621</archetype_id>
+						<rc_id>
+							<root>
+								<oid>oid_value</oid>
+							</root>
+						</rc_id>
+						<synthesised>false</synthesised>
+						<value xsi:type="IVLPQ">
+							<high>
+								<value>0.10</value>
+								<units>
+									<codingSchemeName>UCUM</codingSchemeName>
+									<codeValue>umol/L</codeValue>
+								</units>
+							</high>
+							<highClosed>true</highClosed>
+						</value>
+					</parts>
+				</items>
+				<!--CONCLUSION-->
+				<items xsi:type="CLUSTER">
+					<name xsi:type="SIMPLE_TEXT">
+						<originalText>Заключение на лекаря</originalText>
+					</name>
+					<archetype_id>at0584</archetype_id>
+					<rc_id>
+						<root>
+							<oid>oid_value</oid>
+						</root>
+					</rc_id>
+					<synthesised>true</synthesised>
+					<structure_type>
+						<codingSchemeName>CEN/TC251/EN13606-3:STRUCTURE_TYPE</codingSchemeName>
+						<codeValue>STRC01</codeValue>
+					</structure_type>
+					<!--CLINICALLY_FIT-->
+					<parts xsi:type="ELEMENT">
+						<name xsi:type="SIMPLE_TEXT">
+							<originalText>Клинично здрав</originalText>
+						</name>
+						<archetype_id>at0586</archetype_id>
+						<rc_id>
+							<root>
+								<oid>oid_value</oid>
+							</root>
+						</rc_id>
+						<synthesised>false</synthesised>
+						<!--CLINICALLY_FIT_VALUE-->
+						<value xsi:type="SIMPLE_TEXT">
+							<originalText>0</originalText>
 						</value>
 					</parts>
 					<!--ILLNESSES-->
 					<parts xsi:type="CLUSTER">
 						<name xsi:type="SIMPLE_TEXT">
-							<nullFlavor>
-								<codeValue>NI</codeValue>
-							</nullFlavor>
+							<originalText>Заболявания</originalText>
 						</name>
 						<archetype_id>at0589</archetype_id>
 						<rc_id>
@@ -2694,9 +2879,7 @@
 						<!--ILLNESS-->
 						<parts xsi:type="ELEMENT">
 							<name xsi:type="SIMPLE_TEXT">
-								<nullFlavor>
-									<codeValue>NI</codeValue>
-								</nullFlavor>
+								<originalText>Заболяване</originalText>
 							</name>
 							<archetype_id>at0591</archetype_id>
 							<rc_id>
@@ -2705,26 +2888,18 @@
 								</root>
 							</rc_id>
 							<synthesised>true</synthesised>
-							<!--ILLNESS_VALUE -->
-							<value xsi:type="CODED_TEXT">
-								<nullFlavor>
-									<codingSchemeName>ICD10_1998</codingSchemeName>
-								</nullFlavor>
-								<codedValue>
-									<nullFlavor>
-										<codeValue>codeValue_value</codeValue>
-									</nullFlavor>
-								</codedValue>
-								<!-- <displayName>&amp;#1047;&amp;#1072;&amp;#1073;&amp;#1086;&amp;#1083;&amp;#1103;&amp;#1074;&amp;#1072;&amp;#1085;&amp;#107</displayName> -->
+							<!--ILLNESS_VALUE-->
+							<value xsi:type="CV">
+								<codingSchemeName>ICD10_1998</codingSchemeName>
+								<codeValue>G62.2</codeValue>
+								<displayName>Polyneuropathy due to other toxic agents</displayName>
 							</value>
 						</parts>
 					</parts>
-					<!--DISPANSERISATION_YESNO-->
+					<!--DISPENSARIZATION_YESNO-->
 					<parts xsi:type="ELEMENT">
 						<name xsi:type="SIMPLE_TEXT">
-							<nullFlavor>
-								<codeValue>NI</codeValue>
-							</nullFlavor>
+							<originalText>Подлежи на диспансеризация</originalText>
 						</name>
 						<archetype_id>at0593</archetype_id>
 						<rc_id>
@@ -2733,7 +2908,7 @@
 							</root>
 						</rc_id>
 						<synthesised>false</synthesised>
-						<!--DISPANSERISATION_YESNO_VALUE -->
+						<!--DISPENSARIZATION_YESNO_VALUE-->
 						<value xsi:type="SIMPLE_TEXT">
 							<originalText>0</originalText>
 						</value>
@@ -2741,9 +2916,7 @@
 					<!--HOSPITALIZATION_YESNO-->
 					<parts xsi:type="ELEMENT">
 						<name xsi:type="SIMPLE_TEXT">
-							<nullFlavor>
-								<codeValue>NI</codeValue>
-							</nullFlavor>
+							<originalText>Подлежи на хоспитализация</originalText>
 						</name>
 						<archetype_id>at0595</archetype_id>
 						<rc_id>
@@ -2752,7 +2925,7 @@
 							</root>
 						</rc_id>
 						<synthesised>true</synthesised>
-						<!--HOSPITALIZATION_YESNO_VALUE -->
+						<!--HOSPITALIZATION_YESNO_VALUE-->
 						<value xsi:type="SIMPLE_TEXT">
 							<originalText>0</originalText>
 						</value>
@@ -2760,9 +2933,7 @@
 					<!--NEEDS_EMPLOYMENT-->
 					<parts xsi:type="ELEMENT">
 						<name xsi:type="SIMPLE_TEXT">
-							<nullFlavor>
-								<codeValue>NI</codeValue>
-							</nullFlavor>
+							<originalText>Нуждае се от трудоустрояване</originalText>
 						</name>
 						<archetype_id>at0597</archetype_id>
 						<rc_id>
@@ -2771,7 +2942,7 @@
 							</root>
 						</rc_id>
 						<synthesised>true</synthesised>
-						<!--NEEDS_EMPLOYMENT_VALUE -->
+						<!--NEEDS_EMPLOYMENT_VALUE-->
 						<value xsi:type="SIMPLE_TEXT">
 							<originalText>1</originalText>
 						</value>
@@ -2781,9 +2952,7 @@
 			<!--PERIODIC_OBLIGATORY_EXAM-->
 			<members xsi:type="ENTRY">
 				<name xsi:type="SIMPLE_TEXT">
-					<nullFlavor>
-						<codeValue>NI</codeValue>
-					</nullFlavor>
+					<originalText>Задължителен периодичен медицински преглед</originalText>
 				</name>
 				<archetype_id>at0123</archetype_id>
 				<rc_id>
@@ -2796,9 +2965,7 @@
 				<!--COMMISSION-->
 				<items xsi:type="CLUSTER">
 					<name xsi:type="SIMPLE_TEXT">
-						<nullFlavor>
-							<codeValue>NI</codeValue>
-						</nullFlavor>
+						<originalText>Комисия на службата по трудова медицина</originalText>
 					</name>
 					<archetype_id>at0174</archetype_id>
 					<rc_id>
@@ -2814,9 +2981,7 @@
 					<!--ADDRESS-->
 					<parts xsi:type="ELEMENT">
 						<name xsi:type="SIMPLE_TEXT">
-							<nullFlavor>
-								<codeValue>NI</codeValue>
-							</nullFlavor>
+							<originalText>Адрес на комисията</originalText>
 						</name>
 						<archetype_id>at0176</archetype_id>
 						<rc_id>
@@ -2825,17 +2990,11 @@
 							</root>
 						</rc_id>
 						<synthesised>false</synthesised>
-						<!--ADDRESS_VALIUE-->
-						<value xsi:type="SIMPLE_TEXT">
-							<originalText>originalText_value</originalText>
-						</value>
 					</parts>
 					<!--TITLE-->
 					<parts xsi:type="ELEMENT">
 						<name xsi:type="SIMPLE_TEXT">
-							<nullFlavor>
-								<codeValue>NI</codeValue>
-							</nullFlavor>
+							<originalText>Наименование на комисията</originalText>
 						</name>
 						<archetype_id>at0190</archetype_id>
 						<rc_id>
@@ -2846,15 +3005,13 @@
 						<synthesised>true</synthesised>
 						<!--TITLE_VALUE-->
 						<value xsi:type="SIMPLE_TEXT">
-							<originalText>originalText_value</originalText>
+							<originalText>Комисия на службата по трудова медицина</originalText>
 						</value>
 					</parts>
 					<!--DATE-->
 					<parts xsi:type="ELEMENT">
 						<name xsi:type="SIMPLE_TEXT">
-							<nullFlavor>
-								<codeValue>NI</codeValue>
-							</nullFlavor>
+							<originalText>Дата на заключението</originalText>
 						</name>
 						<archetype_id>at0192</archetype_id>
 						<rc_id>
@@ -2865,15 +3022,13 @@
 						<synthesised>true</synthesised>
 						<!--DATE-->
 						<value xsi:type="DATE">
-							<date>1915-01-02</date>
+							<date>2020-10-21</date>
 						</value>
 					</parts>
 					<!--COMMISSION_CONCLUSION-->
 					<parts xsi:type="CLUSTER">
 						<name xsi:type="SIMPLE_TEXT">
-							<nullFlavor>
-								<codeValue>NI</codeValue>
-							</nullFlavor>
+							<originalText>Заключение на службата по трудова медицина</originalText>
 						</name>
 						<archetype_id>at0599</archetype_id>
 						<rc_id>
@@ -2889,9 +3044,7 @@
 						<!--PROFESSION_OK-->
 						<parts xsi:type="ELEMENT">
 							<name xsi:type="SIMPLE_TEXT">
-								<nullFlavor>
-									<codeValue>NI</codeValue>
-								</nullFlavor>
+								<originalText>Годен за длъжността/професията</originalText>
 							</name>
 							<archetype_id>at0601</archetype_id>
 							<rc_id>
@@ -2900,17 +3053,15 @@
 								</root>
 							</rc_id>
 							<synthesised>true</synthesised>
-							<!--PROFESSION_OK_VALUE -->
+							<!--PROFESSION_OK_VALUE-->
 							<value xsi:type="SIMPLE_TEXT">
-								<originalText>1</originalText>
+								<originalText>0</originalText>
 							</value>
 						</parts>
 						<!--WORKPLACE_OK-->
 						<parts xsi:type="ELEMENT">
 							<name xsi:type="SIMPLE_TEXT">
-								<nullFlavor>
-									<codeValue>NI</codeValue>
-								</nullFlavor>
+								<originalText>Работна среда</originalText>
 							</name>
 							<archetype_id>at0194</archetype_id>
 							<rc_id>
@@ -2921,15 +3072,13 @@
 							<synthesised>false</synthesised>
 							<!--WORKPLACE_OK_VALUE-->
 							<value xsi:type="SIMPLE_TEXT">
-								<originalText>originalText_value</originalText>
+								<originalText>Работната среда е неподходяща</originalText>
 							</value>
 						</parts>
 						<!--CONDITIONS-->
 						<parts xsi:type="CLUSTER">
 							<name xsi:type="SIMPLE_TEXT">
-								<nullFlavor>
-									<codeValue>NI</codeValue>
-								</nullFlavor>
+								<originalText>Условия</originalText>
 							</name>
 							<archetype_id>at0604</archetype_id>
 							<rc_id>
@@ -2945,9 +3094,7 @@
 							<!--CONDITION-->
 							<parts xsi:type="ELEMENT">
 								<name xsi:type="SIMPLE_TEXT">
-									<nullFlavor>
-										<codeValue>NI</codeValue>
-									</nullFlavor>
+									<originalText>Условие</originalText>
 								</name>
 								<archetype_id>at0606</archetype_id>
 								<rc_id>
@@ -2956,82 +3103,9 @@
 									</root>
 								</rc_id>
 								<synthesised>true</synthesised>
-								<!--CONDITION_VALUE -->
+								<!--CONDITION_VALUE-->
 								<value xsi:type="SIMPLE_TEXT">
-									<originalText>originalText_value</originalText>
-									<language>
-										<codingSchemeName>ISO_639-1</codingSchemeName>
-										<codeValue>en</codeValue>
-									</language>
-									<charset>
-										<codingSchemeName>IANA::CHARACTER_SET</codingSchemeName>
-										<codeValue>UTF-16</codeValue>
-									</charset>
-								</value>
-							</parts>
-						</parts>
-						<!--PROFESSION_EXCEPTIONS-->
-						<parts xsi:type="CLUSTER">
-							<name xsi:type="SIMPLE_TEXT">
-								<nullFlavor>
-									<codeValue>NI</codeValue>
-								</nullFlavor>
-							</name>
-							<archetype_id>at0001</archetype_id>
-							<rc_id>
-								<root>
-									<oid>oid_value</oid>
-								</root>
-							</rc_id>
-							<synthesised>false</synthesised>
-							<structure_type>
-								<codingSchemeName>CEN/TC251/EN13606-3:STRUCTURE_TYPE</codingSchemeName>
-								<codeValue>STRC01</codeValue>
-							</structure_type>
-							<!--PROFESSION-->
-							<parts xsi:type="ELEMENT">
-								<name xsi:type="SIMPLE_TEXT">
-									<nullFlavor>
-										<codeValue>NI</codeValue>
-									</nullFlavor>
-								</name>
-								<archetype_id>at0010</archetype_id>
-								<rc_id>
-									<root>
-										<oid>oid_value</oid>
-									</root>
-								</rc_id>
-								<synthesised>true</synthesised>
-								<!--PROFESSION_VALUE-->
-								<value xsi:type="SIMPLE_TEXT">
-									<originalText>originalText_value</originalText>
-									<language>
-										<codingSchemeName>ISO_639-1</codingSchemeName>
-										<codeValue>en</codeValue>
-									</language>
-									<charset>
-										<codingSchemeName>IANA::CHARACTER_SET</codingSchemeName>
-										<codeValue>UTF-16</codeValue>
-									</charset>
-								</value>
-							</parts>
-							<!--INDUSRTY_TITLE-->
-							<parts xsi:type="ELEMENT">
-								<name xsi:type="SIMPLE_TEXT">
-									<nullFlavor>
-										<codeValue>NI</codeValue>
-									</nullFlavor>
-								</name>
-								<archetype_id>at0032</archetype_id>
-								<rc_id>
-									<root>
-										<oid>oid_value</oid>
-									</root>
-								</rc_id>
-								<synthesised>false</synthesised>
-								<!--INDUSRTY_TITLE_VALUE-->
-								<value xsi:type="SIMPLE_TEXT">
-									<originalText>originalText_value</originalText>
+									<originalText>Без опасни химични агенти</originalText>
 									<language>
 										<codingSchemeName>ISO_639-1</codingSchemeName>
 										<codeValue>bg</codeValue>
@@ -3093,7 +3167,7 @@
 							</root>
 						</rc_id>
 						<synthesised>true</synthesised>
-						<!--ADDRESS_VALIUE-->
+						<!--ADDRESS_VALUE-->
 						<value xsi:type="SIMPLE_TEXT">
 							<originalText>originalText_value</originalText>
 						</value>
@@ -3169,7 +3243,7 @@
 							</root>
 						</rc_id>
 						<synthesised>true</synthesised>
-						<!--NEGATIVE_VAUE-->
+						<!--NEGATIVE_VALUE-->
 						<value xsi:type="SIMPLE_TEXT">
 							<originalText>1</originalText>
 						</value>
