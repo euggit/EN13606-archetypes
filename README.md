@@ -64,6 +64,8 @@ constraints of the archetype and the instances, arranges the files in four folde
   in the fourth year of employment, and three months later the urine lead level, the diagnosis G62.2 and the conclusion
   of the occupational health service on the obligatory periodic exam. In instances No. 1 and No. 2, the periodic medical
   exams of the second job record no biological monitoring and no diagnosis.
+- In the archetype, the structure type of the general practitioner cluster (`at0219`) is STRC01 (list), as in the
+  instances: the cluster holds elements, not the rows of a table (STRC02).
 
 The record component identifiers (`rc_id`) and the elements outside the case keep the placeholder values of the
 generated instances: `oid_value` for identifiers, `originalText_value` for texts and generated dates.
